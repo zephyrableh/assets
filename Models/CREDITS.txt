@@ -1,0 +1,5 @@
+Tung Sahur by ESO.glb
+  "Tung Tung Tung Sahur [NOT AI]" by ESO (https://sketchfab.com/ESOOOO)
+  https://sketchfab.com/3d-models/tung-tung-tung-sahur-not-ai-3577ea207ce647f2a3158f4c3235089d
+  License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  Changes: bat attached to the right hand, bones renamed, animations removed
