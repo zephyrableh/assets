@@ -1,3 +1,21 @@
+Kaneki Ken.glb
+  "Tokyo Ghoul - Kaneki Ken" by limboautomata (https://sketchfab.com/limboautomata)
+  License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  Changes: bones renamed, rotated 180°
+
+Minato Namikaze.glb
+  "Freefire New 3D Character Minato Namikaze" by AJ Studio (https://sketchfab.com/AJStudio)
+  License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Satoru Gojo.glb
+  "Satoru Gojo Shinjuku Battle Style" by Yume Official (https://sketchfab.com/YumeOfficial)
+  License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  Changes: meshes merged, floating orbs removed, bones renamed
+
+Talking Tom.glb
+  "Talking Tom" by KreekCraft2026 (https://sketchfab.com/KreekCraft2026)
+  License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
 Tung Sahur by ESO.glb
   "Tung Tung Tung Sahur [NOT AI]" by ESO (https://sketchfab.com/ESOOOO)
   https://sketchfab.com/3d-models/tung-tung-tung-sahur-not-ai-3577ea207ce647f2a3158f4c3235089d
